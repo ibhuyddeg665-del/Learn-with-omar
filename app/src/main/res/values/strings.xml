@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">سبورتي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_board">السبورة</string>
+    <string name="nav_exam">الامتحان</string>
+    <string name="nav_game">اللعبة</string>
+    <string name="nav_timer">المؤقت</string>
+
+    <string name="hero_title">أهلاً بك في سبورتي</string>
+    <string name="hero_subtitle">مدرسك الذكي لكل المواد والمراحل الدراسية</string>
+    <string name="topic_hint">اكتب اسم الدرس أو السؤال (مثال: نظرية فيثاغورس)</string>
+    <string name="paste_text_hint">أو الصق نص الدرس هنا لتلخيصه وشرحه...</string>
+    <string name="start_lesson_cta">اشرح لي على السبورة</string>
+    <string name="quick_summary_cta">تلخيص سريع</string>
+    <string name="ask_voice_cta">اسأل بصوتك</string>
+
+    <string name="tab_whiteboard">السبورة</string>
+    <string name="tab_examples">أمثلة</string>
+    <string name="tab_images">صور موثقة</string>
+    <string name="tab_summary">الملخص</string>
+
+    <string name="btn_play">تشغيل</string>
+    <string name="btn_pause">إيقاف</string>
+    <string name="btn_replay">إعادة</string>
+    <string name="btn_next">التالي</string>
+    <string name="btn_prev">السابق</string>
+    <string name="btn_export_pdf">تصدير PDF</string>
+    <string name="btn_print_pdf">طباعة</string>
+    <string name="btn_grade_exam">تصحيح الامتحان</string>
+    <string name="btn_new_exam">امتحان جديد</string>
+    <string name="btn_start_game">ابدأ اللعبة</string>
+    <string name="btn_retry">حاول تاني</string>
+    <string name="btn_mute">كتم الصوت</string>
+    <string name="btn_unmute">تشغيل الصوت</string>
+    <string name="btn_interrupt_speak">قاطع المدرس واسأل بصوتك</string>
+
+    <string name="timer_title">مؤقت مكعب الثلج</string>
+    <string name="timer_break_channel_name">تنبيهات الراحة</string>
+    <string name="timer_break_title">وقت الراحة يا بطل!</string>
+    <string name="timer_break_body">مكعب الثلج ساح تماماً — خد نفسك وارتاح 5 دقائق.</string>
+    <string name="timer_study_done_title">انتهت الراحة!</string>
+    <string name="timer_study_done_body">جاهز تبدأ جلسة تركيز جديدة مع سبورتي؟</string>
+
+    <string name="mic_permission_needed">محتاجين إذن الميكروفون عشان تسمعنا سؤالك.</string>
+    <string name="image_attribution_note">الصور من ويكيميديا كومنز (رخص حرة مع ذكر المصدر).</string>
+</resources>

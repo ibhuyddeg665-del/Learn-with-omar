@@ -1,0 +1,6 @@
+{
+  "name": "سبورتي",
+  "description": "مدرس ذكاء اصطناعي عربي لكل المواد والمراحل الدراسية: سبورة بيضاء تفاعلية، أمثلة متدرجة، صور موثقة، ملخصات، امتحانات PDF، لعبة أسئلة، مؤقت مكعب الثلج، ومحادثة صوتية باللهجة المصرية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
