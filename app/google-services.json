@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55167952631",
+    "project_id": "sabora-16378",
+    "storage_bucket": "sabora-16378.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55167952631:android:110503d4fd4ae51e0295f2",
+        "android_client_info": {
+          "package_name": "com.aistudio.saboorty.kxmrpt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0U2VCPbLauqVbKzU6k-LU-wpU2EwQ0O4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
